@@ -1,0 +1,12 @@
+{
+  "weekday_mask_count": {
+    "prefix": "weekday_mask_count",
+    "body": "weekday_mask_count(${1:start_day}, ${2:days}, ${3:enabled})",
+    "description": "Weekday Mask Count \u00b7 Count allowed weekdays in a half-open span using a seven-value flag vector and the supplied starting weekday from zero to six."
+  },
+  "Import weekday_mask_count": {
+    "prefix": "use_weekday_mask_count",
+    "body": "use vendor::weekday_mask_count::weekday_mask_count;",
+    "description": "Import the installed Weekday Mask Count module"
+  }
+}
