@@ -6,6 +6,9 @@ Count allowed weekdays in a half-open span using a seven-value flag vector and t
 
 Calendar, time and scheduling · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-weekday-mask-count](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-weekday-mask-count.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-weekday-mask-count)
+
 ## Function
 
 ```blyx
